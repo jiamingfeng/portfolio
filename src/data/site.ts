@@ -72,7 +72,7 @@ export const timeline: TimelineEntry[] = [
     ],
   },
   {
-    role: 'Principal Gameplay Engineer',
+    role: 'Principal Software Engineer',
     company: 'Self-Employed',
     period: '06/2022 – Present',
     location: 'Remote',

@@ -101,7 +101,7 @@ export const projects: Project[] = [
   {
     slug: 'exodus',
     title: 'Exodus',
-    role: 'Principal Gameplay Engineer',
+    role: 'Principal Software Engineer',
     period: '04/2023 – 12/2024',
     link: { label: 'exodusgame.com', url: 'https://www.exodusgame.com/' },
     blurb:
