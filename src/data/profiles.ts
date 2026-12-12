@@ -127,7 +127,7 @@ export const xrProfile: Profile = {
     'Game AI / Animation / GPU',
     'UX / Qt / ImGui / egui',
     'Python / Rust',
-    'AI-Assisted Dev (LLM agents)',
+    'AI-Assisted Dev (LLMs, RAG)',
     'DCC (Maya / Blender / Houdini)',
     'Asset Pipeline',
   ]),

@@ -45,11 +45,11 @@ export const skills: Skill[] = [
   { name: 'VR / AR / XR', level: 90 },
   { name: 'Game AI / Animation / GPU', level: 80 },
   { name: 'DCC (Maya / Blender / Houdini)', level: 80 },
+  { name: 'AI-Assisted Dev (LLMs, RAG)', level: 80 },
+  { name: 'Python / Rust', level: 75 },
   { name: 'Asset Pipeline', level: 80 },
   { name: 'UX / Qt / ImGui / egui', level: 70 },
   { name: 'Unity / C#', level: 70 },
-  { name: 'Python / Rust', level: 75 },
-  { name: 'AI-Assisted Dev (LLM agents)', level: 75 },
 ];
 
 export interface TimelineEntry {
